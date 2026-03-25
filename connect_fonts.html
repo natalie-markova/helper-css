@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my document</title>
+    <!-- Способ 1: Подключение шрифтов с Google Fonts (через <link>) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Michroma&display=swap" rel="stylesheet">
+    <!-- Способ 2: Подключение шрифтов с локальных файлов (через @font-face в CSS) -->
+    <!-- Для этого нужно создать файл css (или любой другой CSS файл) и добавить в него следующее содержимое: -->
+    <!--
+    @font-face {
+      font-family: 'MyCustomFont'; // Название шрифта, как вы хотите его использовать в CSS
+      src: url('./fonts/mycustomfont-regular.woff2') format('woff2'), // Путь к файлу шрифта. Укажите правильное имя файла.
+           url('./fonts/mycustomfont-regular.woff') format('woff'); // Можно добавить несколько форматов для лучшей совместимости
+      font-weight: normal; // или 400
+      font-style: normal; // или 'italic'
+    } -->
+    <!-- После добавления @font-face в CSS, подключите этот CSS файл -->
+    <link rel="stylesheet" href="./normolize.css">
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+    <main>
+        <div>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Optio officia enim consequatur rerum placeat nisi ad tempore tenetur cum cumque quae, non molestiae dolorem inventore odit ea! Possimus, quisquam iste?</div>
+    </main>
+</body>
+</html>
